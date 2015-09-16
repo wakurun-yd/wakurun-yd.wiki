@@ -1,2 +1,2 @@
 Welcome to the wakurun-yd wiki!
-* _PO足跡残してみる=3_
+* 9月の通常回参加者からのフィードバック
